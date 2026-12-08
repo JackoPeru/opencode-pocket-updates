@@ -1,13 +1,13 @@
 {
-    "versionCode":  5,
-    "versionName":  "1.0.4",
-    "tagName":  "v1.0.4-5",
-    "apkUrl":  "https://github.com/JackoPeru/opencode-pocket-updates/releases/download/v1.0.4-5/OpenCodePocket-release.apk",
+    "versionCode":  6,
+    "versionName":  "1.0.5",
+    "tagName":  "v1.0.5-6",
+    "apkUrl":  "https://github.com/JackoPeru/opencode-pocket-updates/releases/download/v1.0.5-6/OpenCodePocket-release.apk",
     "assetName":  "OpenCodePocket-release.apk",
-    "assetSize":  7717958,
-    "sha256":  "15c94d06189cf9f5cef1a3bd847a0de73877a572cfa19261cbbc6314dbdbb965",
-    "publishedAt":  "2026-12-08T17:29:34Z",
+    "assetSize":  7734342,
+    "sha256":  "2e2d5ee48099f9194d88b64cedf4ce78d400b72d56c44742b88fa4e7d1c4ede6",
+    "publishedAt":  "2026-12-08T17:46:01Z",
     "notes":  [
-                  "Novita: configurazione automatica al primo avvio. L\u0027app recupera URL e password dal PC via Tailscale, senza inserire nulla e senza password nell\u0027APK. Le nuove chat ereditano modello, agente e cartella."
+                  "Aggiunto il selettore modello ed effort in chat: si cambia al volo e la scelta diventa il default per le nuove chat. Aggiornamento installabile dal banner in app."
               ]
 }
